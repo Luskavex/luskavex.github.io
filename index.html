@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Luskavex — Web, mobil ve özel yazılım stüdyosu</title>
+<meta name="description" content="Luskavex web siteleri, web ve mobil uygulamalar, otomasyonlar ve özel yazılımlar geliştirir. Küçük, hızlı ve sağlam.">
+<meta name="theme-color" content="#070a08">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Luskavex — Web, mobil ve özel yazılım stüdyosu">
+<meta property="og:description" content="Web siteleri, uygulamalar ve özel yazılım. Küçük, hızlı ve sağlam.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/serif.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#ana">İçeriğe geç</a>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#ana" aria-label="Luskavex, sayfa başı">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 5v22h18"/><path d="M13 5v16h12"/><path d="M19 5v10h6"/></svg>
+      <span>Luskavex</span>
+    </a>
+    <nav class="menu" aria-label="Bölümler">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#isler">İşler</a>
+      <a href="#surec">Süreç</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="btn btn-line btn-sm" href="https://github.com/Luskavex" rel="noopener noreferrer">GitHub</a>
+  </div>
+</header>
+
+<main id="ana">
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="label e1">Yazılım stüdyosu · Web · Mobil · Otomasyon</p>
+      <h1 class="e2">Web siteleri, uygulamalar ve özel yazılım. <em>Küçük, hızlı, sağlam.</em></h1>
+      <p class="lede e3">Luskavex fikri dinler, sadece gerekeni yazar ve teslim ettiği her şeyi belgeler. Bu sayfada takip kodu, çerez ve dış bağlantı yok; yandaki ölçüm canlı.</p>
+      <div class="cta e4">
+        <a class="btn btn-solid" href="#iletisim">Projenizi anlatın <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-line" href="https://github.com/Luskavex" rel="noopener noreferrer">Kodlarımızı görün</a>
+      </div>
+    </div>
+
+    <figure class="frame live e5" aria-label="Bu sayfanın canlı ölçümü">
+      <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-t">bu sayfa · canlı ölçüm</span><span class="pulse" aria-hidden="true"></span></div>
+      <dl class="meter">
+        <div><dt>Takip kodu</dt><dd class="good">yok</dd></div>
+        <div><dt>Yüklenme</dt><dd id="m-load">ölçülüyor…</dd></div>
+        <div><dt>İstek sayısı</dt><dd id="m-req">—</dd></div>
+        <div><dt>Çerez</dt><dd id="m-cookie">—</dd></div>
+        <div><dt>Dış bağlantı</dt><dd id="m-ext">—</dd></div>
+      </dl>
+      <div class="headers">
+        <p class="h-t">Sunucunun gönderdiği güvenlik başlıkları</p>
+        <ul id="m-head"><li class="muted">Sayfa sunucudan açıldığında burada görünür.</li></ul>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section id="hizmetler" class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">01 — Hizmetler</p>
+      <h2>Altı iş, <em>tek standart.</em></h2>
+    </div>
+    <div class="svc">
+      <div class="svc-list" role="tablist" aria-label="Hizmetler">
+        <button type="button" role="tab" aria-selected="true" aria-controls="p1" id="t1"><span>01</span>Web geliştirme</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="p2" id="t2"><span>02</span>Mobil uygulama</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="p3" id="t3"><span>03</span>Özel yazılım</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="p4" id="t4"><span>04</span>Yapay zekâ ve otomasyon</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="p5" id="t5"><span>05</span>Arayüz tasarımı</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="p6" id="t6"><span>06</span>API ve entegrasyon</button>
+      </div>
+      <div class="svc-panels">
+        <article class="panel on" role="tabpanel" id="p1" aria-labelledby="t1">
+          <h3>Web geliştirme</h3>
+          <p>Kurumsal siteler, tanıtım sayfaları ve web uygulamaları. Yavaş bağlantıda da hızlı açılır, telefonda düzgün görünür, bakımı kolaydır.</p>
+          <ul><li>Erişilebilir, anlamsal HTML</li><li>Tasarımdan önce belirlenen boyut bütçesi</li><li>Kaynak kod, belge ve kurulum notlarıyla teslim</li></ul>
+          <pre class="snip" aria-hidden="true"><b>&lt;main&gt;</b>
+  <b>&lt;h1&gt;</b>Ne satıyorsanız, ilk satırda<b>&lt;/h1&gt;</b>
+  <i>&lt;!-- takip kodu yok --&gt;</i>
+<b>&lt;/main&gt;</b></pre>
+        </article>
+        <article class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
+          <h3>Mobil uygulama</h3>
+          <p>Flutter ile tek kod tabanından Android ve iOS. Gerektiğinde internetsiz çalışır, veriler telefonda kalır.</p>
+          <ul><li>İki platform, tek kod</li><li>Cihazda saklanan veri</li><li>Mağaza yayınına hazır derleme</li></ul>
+          <pre class="snip" aria-hidden="true"><b>flutter</b> build apk --release
+<i>✓ app-release.apk</i></pre>
+        </article>
+        <article class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
+          <h3>Özel yazılım</h3>
+          <p>Masaüstü araçları, komut satırı programları ve iç kullanım yazılımları. Tek iş için yazılır, o işi iyi yapar.</p>
+          <ul><li>İşe göre Python, C++ veya Dart</li><li>Önce Linux, gerekirse her platform</li><li>Komut satırı ve masaüstü araçları</li></ul>
+          <pre class="snip" aria-hidden="true"><b>$</b> shelf apply --dry-run
+<i>42 dosya taşınacak, 0 çakışma</i></pre>
+        </article>
+        <article class="panel" role="tabpanel" id="p4" aria-labelledby="t4">
+          <h3>Yapay zekâ ve otomasyon</h3>
+          <p>Her hafta elle yapılan işleri betiğe bağlarız. Makine öğrenmesini sadece gerçekten işe yaradığı yerde, sınırlarını yazarak kullanırız.</p>
+          <ul><li>Önce süreç, sonra otomasyon</li><li>Kayıt tutan, güvenle duran betikler</li><li>Sınırları belgelenmiş ML denemeleri</li></ul>
+          <pre class="snip" aria-hidden="true"><b>python</b> rapor.py --hafta 48
+<i>3 dosya birleştirildi, 0 hata</i></pre>
+        </article>
+        <article class="panel" role="tabpanel" id="p5" aria-labelledby="t5">
+          <h3>Arayüz tasarımı</h3>
+          <p>Önce akış ve yerleşim, sonra renk. Net hiyerarşi, okunur kontrast, klavyeyle de kullanılabilen bileşenler.</p>
+          <ul><li>Akış ve ekran taslakları</li><li>Renk, yazı ve boşluk sistemi</li><li>Erişilebilirlik kontrolü</li></ul>
+          <pre class="snip" aria-hidden="true"><b>--yesil</b>: #2e7d52;
+<b>--metin</b>: #e8efe9; <i>/* 15.8:1 */</i></pre>
+        </article>
+        <article class="panel" role="tabpanel" id="p6" aria-labelledby="t6">
+          <h3>API ve entegrasyon</h3>
+          <p>Kullandığınız servisleri birbirine bağlarız. Şifreler koddan ayrı durur, hatalar sessizce yutulmaz.</p>
+          <ul><li>REST ve JSON</li><li>Koddan ayrı saklanan anahtarlar</li><li>Zaman aşımı, yeniden deneme, okunur kayıt</li></ul>
+          <pre class="snip" aria-hidden="true"><b>GET</b> /siparisler <i>200 · 142 ms</i>
+<b>POST</b> /fatura <i>201 · 98 ms</i></pre>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="isler" class="sec sec-alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">02 — İşler</p>
+      <h2>Açık kaynak, <em>herkes inceleyebilir.</em></h2>
+      <p class="sec-p">Her hizmet için sıfırdan yazdığımız bir örnek proje. Kodları, testleri ve belgeleri GitHub'da.</p>
+    </div>
+    <div class="work">
+      <a class="job" href="https://github.com/Luskavex/paperboard" rel="noopener noreferrer">
+        <div class="frame demo" aria-hidden="true">
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">paperboard</span></div>
+          <div class="kanban"><div><p>Yapılacak</p><u></u><u class="mv"></u></div><div><p>Sürüyor</p><u></u></div><div><p>Bitti</p><u></u><u class="ghost"></u></div></div>
+        </div>
+        <div class="job-b">
+          <p class="meta"><span class="tag">Web</span>HTML · CSS · JS</p>
+          <h3>Paperboard <span class="arr" aria-hidden="true">↗</span></h3>
+          <p>İnternetsiz çalışan, kurulum istemeyen bir iş panosu. Veriler tarayıcıda kalır, kartlar sürükle bırak ya da klavyeyle taşınır.</p>
+        </div>
+      </a>
+      <a class="job" href="https://github.com/Luskavex/verdant" rel="noopener noreferrer">
+        <div class="frame demo" aria-hidden="true">
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">verdant · bileşenler</span></div>
+          <div class="ds"><div class="sw"><i></i><i></i><i></i><i></i><i></i></div><div class="ds-row"><b class="ds-btn">Kaydet</b><b class="ds-btn alt">Vazgeç</b><span class="ds-tog"></span></div><p class="ds-type">Aa <small>Başlık · Metin · Kod</small></p></div>
+        </div>
+        <div class="job-b">
+          <p class="meta"><span class="tag">Arayüz</span>CSS · Tasarım sistemi</p>
+          <h3>Verdant <span class="arr" aria-hidden="true">↗</span></h3>
+          <p>Koyu yeşil, erişilebilir bir tasarım sistemi: renk, yazı ve boşluk değişkenleri, kontrastı ölçülmüş bileşenler, tek CSS dosyası.</p>
+        </div>
+      </a>
+      <a class="job" href="https://github.com/Luskavex/tempo" rel="noopener noreferrer">
+        <div class="frame demo" aria-hidden="true">
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">tempo · odak</span></div>
+          <div class="breath"><span class="ring"></span><p><b>Nefes al</b><b>Nefes ver</b></p></div>
+        </div>
+        <div class="job-b">
+          <p class="meta"><span class="tag">Mobil</span>Flutter · Dart</p>
+          <h3>Tempo <span class="arr" aria-hidden="true">↗</span></h3>
+          <p>Odak süresi ve nefes egzersizi uygulaması. Hesap, reklam ya da internet izni yok; ayarlar telefonda saklanır.</p>
+        </div>
+      </a>
+      <a class="job" href="https://github.com/Luskavex/shelf" rel="noopener noreferrer">
+        <div class="frame demo" aria-hidden="true">
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">shelf apply</span></div>
+          <ol class="log">
+            <li><b class="ok">→</b> fatura_mart.pdf  Belgeler/2026</li>
+            <li><b class="ok">→</b> IMG_2041.jpg  Fotoğraflar/03</li>
+            <li><b class="ok">→</b> sunum.pptx  Belgeler/İş</li>
+            <li><b class="no">=</b> notlar.txt  zaten yerinde</li>
+            <li><b class="ok">✓</b> geri alma kaydı yazıldı</li>
+          </ol>
+        </div>
+        <div class="job-b">
+          <p class="meta"><span class="tag">Özel yazılım</span>Python · Komut satırı</p>
+          <h3>Shelf <span class="arr" aria-hidden="true">↗</span></h3>
+          <p>Kurallara göre dosya düzenleyici. Önce ne yapacağını gösterir, hiçbir dosyanın üzerine yazmaz, tek komutla geri alınır.</p>
+        </div>
+      </a>
+      <a class="job" href="https://github.com/Luskavex/sift" rel="noopener noreferrer">
+        <div class="frame demo" aria-hidden="true">
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">sift predict</span></div>
+          <div class="clf"><p class="q">“Siparişim üç gündür kargoya verilmedi”</p><div class="bars"><p><span>kargo</span><i class="w1"></i></p><p><span>iade</span><i class="w2"></i></p><p><span>ödeme</span><i class="w3"></i></p></div></div>
+        </div>
+        <div class="job-b">
+          <p class="meta"><span class="tag">Yapay zekâ</span>Python · Sıfırdan</p>
+          <h3>Sift <span class="arr" aria-hidden="true">↗</span></h3>
+          <p>Destek mesajlarını konusuna göre ayıran metin sınıflandırıcı. Hazır kütüphane yok; Türkçeye uygun ayrıştırıcı ve Naive Bayes elle yazıldı.</p>
+        </div>
+      </a>
+      <a class="job" href="https://github.com/Luskavex/hookline" rel="noopener noreferrer">
+        <div class="frame demo" aria-hidden="true">
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">hookline</span></div>
+          <ol class="log">
+            <li><b class="ok">POST</b> /hooks/magaza</li>
+            <li><b class="ok">✓</b> imza doğrulandı (HMAC)</li>
+            <li><b class="no">503</b> hedef meşgul, 2 sn sonra</li>
+            <li><b class="ok">200</b> iletildi, 2. deneme</li>
+            <li><b class="no">401</b> imzasız istek reddedildi</li>
+          </ol>
+        </div>
+        <div class="job-b">
+          <p class="meta"><span class="tag">API</span>Python · Webhook</p>
+          <h3>Hookline <span class="arr" aria-hidden="true">↗</span></h3>
+          <p>Gelen webhook'ların imzasını doğrulayıp hedef servise ileten küçük sunucu. Başarısız gönderimleri bekleyerek yeniden dener.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+<section id="surec" class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">03 — Süreç</p>
+      <h2>Yedi adım, <em>hiçbiri atlanmaz.</em></h2>
+    </div>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Keşif</h3><p>Hedef, kullanıcı ve kısıtlar. Başarıyı birlikte tanımlarız.</p></li>
+      <li><span class="n">2</span><h3>Planlama</h3><p>Kapsam, mimari ve varsayımları yazılı bir süre.</p></li>
+      <li><span class="n">3</span><h3>Tasarım</h3><p>Akış ve ekranlar, koddan önce onaylanır.</p></li>
+      <li><span class="n">4</span><h3>Geliştirme</h3><p>Kısa döngüler, yol boyunca denenebilir sürümler.</p></li>
+      <li><span class="n">5</span><h3>Test</h3><p>İşlev, erişilebilirlik, hız ve güvenlik.</p></li>
+      <li><span class="n">6</span><h3>Yayın</h3><p>Belgeli yayın, hazır geri dönüş yolu.</p></li>
+      <li><span class="n">7</span><h3>Bakım</h3><p>Güncelleme, yama ve iyileştirme.</p></li>
+    </ol>
+    <div class="rules">
+      <p><b>Dürüst kapsam.</b> Neyi yaptık, neyi yapmadık; açıkça söyleriz.</p>
+      <p><b>Az ama iyi.</b> Yerini hak etmeyen bağımlılık eklenmez.</p>
+      <p><b>Varsayılan gizlilik.</b> Takip yok, analitik yok. Bu sitede de.</p>
+      <p><b>Tasarımda güvenlik.</b> Şifreler koddan ayrı, sınırlar yazılı.</p>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim" class="sec close">
+  <div class="wrap close-in">
+    <p class="label">04 — İletişim</p>
+    <h2 class="huge">Bir fikriniz mi var? <em>Konuşalım.</em></h2>
+    <p class="close-p">Ne yapmak istediğinizi, zamanınızı ve kısıtlarınızı yazın. Bu sitede form yok; yazdıklarınız bu sunucudan geçmez.</p>
+    <a class="gh" href="https://github.com/Luskavex" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+      <span><small>GitHub</small>github.com/Luskavex</span>
+      <span class="arr" aria-hidden="true">↗</span>
+    </a>
+    <!-- CONTACT_EMAIL: gerçek bir adres olunca ekleyin:
+    <a class="gh" href="mailto:adres@alanadi.com"><span><small>E-posta</small>adres@alanadi.com</span><span class="arr" aria-hidden="true">↗</span></a>
+    -->
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© <span id="yr">2026</span> Luskavex</span>
+    <span>Çerez yok · Takip yok · Yazı tipi: Instrument Serif (OFL)</span>
+  </div>
+</footer>
+</body>
+</html>
