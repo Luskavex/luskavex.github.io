@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Luskavex — Web, mobil ve özel yazılım stüdyosu</title>
-<meta name="description" content="Luskavex web siteleri, web ve mobil uygulamalar, otomasyonlar ve özel yazılımlar geliştirir. Küçük, hızlı ve sağlam.">
+<title>Luskavex — Web sitesi, uygulama ve özel yazılım</title>
+<meta name="description" content="İşinize lazım olan yazılımı biz yaparız: web sitesi, telefon uygulaması, otomasyon ve özel programlar. Ücretsiz araçlar: site önizleme, QR kod, zaman hesabı.">
 <meta name="theme-color" content="#070a08">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
-<meta property="og:title" content="Luskavex — Web, mobil ve özel yazılım stüdyosu">
-<meta property="og:description" content="Web siteleri, uygulamalar ve özel yazılım. Küçük, hızlı ve sağlam.">
+<meta property="og:title" content="Luskavex — İşinize lazım olan yazılımı biz yaparız">
+<meta property="og:description" content="Web sitesi, telefon uygulaması, otomasyon ve özel programlar. Ne istediğinizi anlatın, gerisini biz halledelim.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/serif.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="styles.css">
@@ -20,6 +20,29 @@
 <a class="skip" href="#ana">İçeriğe geç</a>
 <div class="progress" aria-hidden="true"><i id="prog"></i></div>
 
+<!-- icon sprite -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></symbol>
+  <symbol id="i-mobil" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-oto" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15"/><path d="M4 20v-5h5"/></symbol>
+  <symbol id="i-ozel" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.5 17.3a1.8 1.8 0 0 0 2.5 2.5l5.8-5.8a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.3-.6-.6-2.3z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M9 3v4M15 3v4M6 7h12v4a6 6 0 0 1-12 0z"/><path d="M12 17v4"/></symbol>
+  <symbol id="i-tasarim" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.6-.8 1.6-1.6 0-1.3-1.1-1.6-1.1-2.7 0-.8.6-1.4 1.5-1.4H16a5 5 0 0 0 5-5c0-4-4-7.3-9-7.3z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15.5" cy="7.5" r="1.2"/></symbol>
+  <symbol id="i-sohbet" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-belge" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 8.5h2"/></symbol>
+  <symbol id="i-yap" viewBox="0 0 24 24"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M13.5 5l-3 14"/></symbol>
+  <symbol id="i-kutu" viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></symbol>
+  <symbol id="i-tik" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6" height="6" rx="1"/><rect x="14.5" y="3.5" width="6" height="6" rx="1"/><rect x="3.5" y="14.5" width="6" height="6" rx="1"/><path d="M14.5 14.5h2.5v2.5M20.5 14.5v.5M14.5 20.5h6v-3"/></symbol>
+  <symbol id="i-saat" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-anahtar" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></symbol>
+  <symbol id="i-goz" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-adres" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.5 3.6 5.3 3.6 8.5S14.5 18 12 20.5C9.5 18 8.4 15.2 8.4 12S9.5 6 12 3.5z"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-kilit" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+  <symbol id="i-para" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10 7.5v8.5a4 4 0 0 0 4.5-4M8 11.5l5-2M8 14l5-2"/></symbol>
+</svg>
+
 <header class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#ana" aria-label="Luskavex, sayfa başı">
@@ -27,15 +50,16 @@
       <span>Luskavex</span>
     </a>
     <nav class="menu" id="menu" aria-label="Bölümler">
-      <a href="#hizmetler">Hizmetler</a>
-      <a href="#isler">İşler</a>
-      <a href="#surec">Süreç</a>
-      <a href="#planla">Planla</a>
+      <a href="#hizmetler">Ne yapıyoruz?</a>
+      <a href="#dene">Deneyin</a>
+      <a href="#isler">Örnekler</a>
+      <a href="#surec">Nasıl çalışır?</a>
       <a href="#araclar">Araçlar</a>
-      <a href="#sss">SSS</a>
+      <a href="#sss">Sorular</a>
       <a href="#iletisim">İletişim</a>
     </nav>
-    <a class="btn btn-line btn-sm nav-gh" href="https://github.com/Luskavex" rel="noopener noreferrer">GitHub</a>
+    <button type="button" class="fs-btn" id="fs" aria-pressed="false" aria-label="Yazıları büyüt" title="Yazıları büyüt" hidden>A<small>+</small></button>
+    <a class="btn btn-solid btn-sm nav-cta" href="#planla">Proje başlat</a>
     <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç" hidden><i></i><i></i></button>
   </div>
 </header>
@@ -45,103 +69,220 @@
 <section class="hero">
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <p class="label e1">Yazılım stüdyosu · Web · Mobil · Otomasyon</p>
-      <h1 class="e2">Web siteleri, uygulamalar ve özel yazılım. <em>Küçük, hızlı, sağlam.</em></h1>
-      <p class="lede e3">Luskavex fikri dinler, sadece gerekeni yazar ve teslim ettiği her şeyi belgeler. Bu sayfada takip kodu, çerez ve dış bağlantı yok; yandaki ölçüm canlı.</p>
+      <p class="label e1">Luskavex · Yazılım stüdyosu</p>
+      <h1 class="e2">İşinize lazım olan yazılımı <em>biz yaparız.</em></h1>
+      <p class="lede e3">Web sitesi, telefon uygulaması ya da elle yaptığınız bir işi kendi kendine yapan program. Ne istediğinizi kendi kelimelerinizle anlatın, gerisini biz halledelim.</p>
       <div class="cta e4">
-        <a class="btn btn-solid" href="#iletisim">Projenizi anlatın <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn btn-line" href="https://github.com/Luskavex" rel="noopener noreferrer">Kodlarımızı görün</a>
+        <a class="btn btn-solid" href="#hizmetler">Ne lazım? Seçin <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></a>
+        <a class="btn btn-line" href="#onizle">Sitenizi şimdi görün</a>
       </div>
+      <ul class="promise e4">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-tik"/></svg>Teknik bilgi gerekmez</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-tik"/></svg>Fiyat baştan yazılı</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-tik"/></svg>Kod sizin olur</li>
+      </ul>
     </div>
 
-    <figure class="frame live e5" aria-label="Bu sayfanın canlı ölçümü">
-      <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-t">bu sayfa · canlı ölçüm</span><span class="pulse" aria-hidden="true"></span></div>
-      <dl class="meter">
-        <div><dt>Takip kodu</dt><dd class="good">yok</dd></div>
-        <div><dt>Yüklenme</dt><dd id="m-load">ölçülüyor…</dd></div>
-        <div><dt>İstek sayısı</dt><dd id="m-req">—</dd></div>
-        <div><dt>Çerez</dt><dd id="m-cookie">—</dd></div>
-        <div><dt>Dış bağlantı</dt><dd id="m-ext">—</dd></div>
-      </dl>
-      <div class="headers">
-        <p class="h-t">Sunucunun gönderdiği güvenlik başlıkları</p>
-        <ul id="m-head"><li class="muted">Sayfa sunucudan açıldığında burada görünür.</li></ul>
+    <figure class="showcase e5" aria-label="Örnek tasarımlar">
+      <div class="lap">
+        <div class="lap-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="lap-url">sizinsiteniz.com</span></div>
+        <div class="screens" aria-hidden="true">
+          <div class="scr s1"><div class="scr-nav"><b>Kahve Durağı</b><span>Menü</span><span>Konum</span></div><div class="scr-hero"><p>Taze kahve,<br>sıcak sohbet.</p><u>Menüyü gör</u></div><div class="scr-cards"><i></i><i></i><i></i></div></div>
+          <div class="scr s2"><div class="scr-nav"><b>Makas Stüdyo</b><span>Fiyatlar</span><span>Randevu</span></div><div class="scr-hero"><p>Randevunuzu iki<br>dokunuşla alın.</p><u>Randevu al</u></div><div class="scr-cards"><i></i><i></i><i></i></div></div>
+          <div class="scr s3"><div class="scr-nav"><b>Yeşil Bahçe</b><span>Ürünler</span><span>Sepet</span></div><div class="scr-hero"><p>Fideden fidana,<br>kapınıza kadar.</p><u>Ürünlere bak</u></div><div class="scr-cards"><i></i><i></i><i></i></div></div>
+        </div>
       </div>
+      <div class="phone" aria-hidden="true">
+        <div class="ph-notch"></div>
+        <div class="ph-screen">
+          <p class="ph-t">Randevu</p>
+          <div class="ph-days"><i></i><i class="on"></i><i></i><i></i></div>
+          <ul class="ph-slots"><li>10:00</li><li class="on">11:30</li><li>14:00</li></ul>
+          <u>Onayla</u>
+        </div>
+      </div>
+      <figcaption>Örnek tasarımlar. <a class="ul" href="#onizle">Kendi işletmenizle deneyin</a></figcaption>
     </figure>
   </div>
+  <p class="wrap privacy-line"><svg class="ic" aria-hidden="true"><use href="#i-kilit"/></svg><span>Bu sayfada çerez <b id="m-cookie">0</b> · takip kodu <b>0</b> · açılış <b id="m-load">ölçülüyor…</b></span></p>
 </section>
 
 <section id="hizmetler" class="sec">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">01 — Hizmetler</p>
-      <h2>Altı iş, <em>tek standart.</em></h2>
+      <p class="label">01 — Ne yapıyoruz?</p>
+      <h2>Size uyanı seçin, <em>gerisi kolay.</em></h2>
+      <p class="sec-p">Hangisine ihtiyacınız olduğunu bilmiyorsanız sorun değil: en çok benzeyene dokunun, birlikte netleştiririz.</p>
     </div>
-    <div class="svc">
-      <div class="svc-list" role="tablist" aria-label="Hizmetler">
-        <button type="button" role="tab" aria-selected="true" aria-controls="p1" id="t1"><span>01</span>Web geliştirme</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="p2" id="t2"><span>02</span>Mobil uygulama</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="p3" id="t3"><span>03</span>Özel yazılım</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="p4" id="t4"><span>04</span>Yapay zekâ ve otomasyon</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="p5" id="t5"><span>05</span>Arayüz tasarımı</button>
-        <button type="button" role="tab" aria-selected="false" aria-controls="p6" id="t6"><span>06</span>API ve entegrasyon</button>
-      </div>
-      <div class="svc-panels">
-        <article class="panel on" role="tabpanel" id="p1" aria-labelledby="t1">
-          <h3>Web geliştirme</h3>
-          <p>Kurumsal siteler, tanıtım sayfaları ve web uygulamaları. Yavaş bağlantıda da hızlı açılır, telefonda düzgün görünür, bakımı kolaydır.</p>
-          <ul><li>Erişilebilir, anlamsal HTML</li><li>Tasarımdan önce belirlenen boyut bütçesi</li><li>Kaynak kod, belge ve kurulum notlarıyla teslim</li></ul>
-          <pre class="snip" aria-hidden="true"><b>&lt;main&gt;</b>
-  <b>&lt;h1&gt;</b>Ne satıyorsanız, ilk satırda<b>&lt;/h1&gt;</b>
-  <i>&lt;!-- takip kodu yok --&gt;</i>
-<b>&lt;/main&gt;</b></pre>
-        </article>
-        <article class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
-          <h3>Mobil uygulama</h3>
-          <p>Flutter ile tek kod tabanından Android ve iOS. Gerektiğinde internetsiz çalışır, veriler telefonda kalır.</p>
-          <ul><li>İki platform, tek kod</li><li>Cihazda saklanan veri</li><li>Mağaza yayınına hazır derleme</li></ul>
-          <pre class="snip" aria-hidden="true"><b>flutter</b> build apk --release
-<i>✓ app-release.apk</i></pre>
-        </article>
-        <article class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
-          <h3>Özel yazılım</h3>
-          <p>Masaüstü araçları, komut satırı programları ve iç kullanım yazılımları. Tek iş için yazılır, o işi iyi yapar.</p>
-          <ul><li>İşe göre Python, C++ veya Dart</li><li>Önce Linux, gerekirse her platform</li><li>Komut satırı ve masaüstü araçları</li></ul>
-          <pre class="snip" aria-hidden="true"><b>$</b> shelf apply --dry-run
-<i>42 dosya taşınacak, 0 çakışma</i></pre>
-        </article>
-        <article class="panel" role="tabpanel" id="p4" aria-labelledby="t4">
-          <h3>Yapay zekâ ve otomasyon</h3>
-          <p>Her hafta elle yapılan işleri betiğe bağlarız. Makine öğrenmesini sadece gerçekten işe yaradığı yerde, sınırlarını yazarak kullanırız.</p>
-          <ul><li>Önce süreç, sonra otomasyon</li><li>Kayıt tutan, güvenle duran betikler</li><li>Sınırları belgelenmiş ML denemeleri</li></ul>
-          <pre class="snip" aria-hidden="true"><b>python</b> rapor.py --hafta 48
-<i>3 dosya birleştirildi, 0 hata</i></pre>
-        </article>
-        <article class="panel" role="tabpanel" id="p5" aria-labelledby="t5">
-          <h3>Arayüz tasarımı</h3>
-          <p>Önce akış ve yerleşim, sonra renk. Net hiyerarşi, okunur kontrast, klavyeyle de kullanılabilen bileşenler.</p>
-          <ul><li>Akış ve ekran taslakları</li><li>Renk, yazı ve boşluk sistemi</li><li>Erişilebilirlik kontrolü</li></ul>
-          <pre class="snip" aria-hidden="true"><b>--yesil</b>: #2e7d52;
-<b>--metin</b>: #e8efe9; <i>/* 15.8:1 */</i></pre>
-        </article>
-        <article class="panel" role="tabpanel" id="p6" aria-labelledby="t6">
-          <h3>API ve entegrasyon</h3>
-          <p>Kullandığınız servisleri birbirine bağlarız. Şifreler koddan ayrı durur, hatalar sessizce yutulmaz.</p>
-          <ul><li>REST ve JSON</li><li>Koddan ayrı saklanan anahtarlar</li><li>Zaman aşımı, yeniden deneme, okunur kayıt</li></ul>
-          <pre class="snip" aria-hidden="true"><b>GET</b> /siparisler <i>200 · 142 ms</i>
-<b>POST</b> /fatura <i>201 · 98 ms</i></pre>
-        </article>
-      </div>
+    <div class="svc-grid">
+      <article class="svc-card">
+        <span class="svc-ic"><svg class="ic" aria-hidden="true"><use href="#i-web"/></svg></span>
+        <p class="svc-need">“Müşteriler beni internette bulsun.”</p>
+        <h3>Web sitesi</h3>
+        <p>Telefonda ve bilgisayarda düzgün görünen, hızlı açılan bir site. Adresiniz, ürünleriniz, iletişim bilgileriniz hep elinin altında.</p>
+        <p class="svc-ex"><b>Örneğin:</b> kafe, kuaför, mağaza, ofis, kişisel site</p>
+        <button type="button" class="btn btn-line btn-sm" data-plan="Web sitesi">Bunu istiyorum <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></button>
+      </article>
+      <article class="svc-card">
+        <span class="svc-ic"><svg class="ic" aria-hidden="true"><use href="#i-mobil"/></svg></span>
+        <p class="svc-need">“Müşterilerim telefondan kullansın.”</p>
+        <h3>Telefon uygulaması</h3>
+        <p>Android ve iPhone için tek seferde yapılan uygulama. Gerekirse internet olmadan da çalışır.</p>
+        <p class="svc-ex"><b>Örneğin:</b> randevu, sipariş, üyelik, takip uygulaması</p>
+        <button type="button" class="btn btn-line btn-sm" data-plan="Mobil uygulama">Bunu istiyorum <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></button>
+      </article>
+      <article class="svc-card">
+        <span class="svc-ic"><svg class="ic" aria-hidden="true"><use href="#i-oto"/></svg></span>
+        <p class="svc-need">“Her hafta aynı işi elle yapmaktan bıktım.”</p>
+        <h3>Otomasyon</h3>
+        <p>Tekrar eden işi bir program yapar: dosyaları birleştirir, rapor hazırlar, mesaj gönderir. Siz sadece sonucu görürsünüz.</p>
+        <p class="svc-ex"><b>Örneğin:</b> Excel birleştirme, haftalık rapor, dosya düzenleme</p>
+        <button type="button" class="btn btn-line btn-sm" data-plan="Otomasyon / betik">Bunu istiyorum <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></button>
+      </article>
+      <article class="svc-card">
+        <span class="svc-ic"><svg class="ic" aria-hidden="true"><use href="#i-ozel"/></svg></span>
+        <p class="svc-need">“Hazır programlar benim işime uymuyor.”</p>
+        <h3>Size özel program</h3>
+        <p>Sadece sizin işiniz için yazılan bilgisayar programı. Fazlası yok, eksiği yok; tek işi iyi yapar.</p>
+        <p class="svc-ex"><b>Örneğin:</b> stok takibi, müşteri listesi, iç kullanım araçları</p>
+        <button type="button" class="btn btn-line btn-sm" data-plan="Masaüstü / komut satırı aracı">Bunu istiyorum <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></button>
+      </article>
+      <article class="svc-card">
+        <span class="svc-ic"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg></span>
+        <p class="svc-need">“Kullandığım programlar birbiriyle konuşsun.”</p>
+        <h3>Programları bağlama</h3>
+        <p>Mağazanız, muhasebeniz, tablolarınız… Bir yerde olan bilgi, elle taşımadan öbür tarafa geçer.</p>
+        <p class="svc-ex"><b>Örneğin:</b> sipariş gelince tabloya yazma, otomatik fatura</p>
+        <button type="button" class="btn btn-line btn-sm" data-plan="API / entegrasyon">Bunu istiyorum <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></button>
+      </article>
+      <article class="svc-card">
+        <span class="svc-ic"><svg class="ic" aria-hidden="true"><use href="#i-tasarim"/></svg></span>
+        <p class="svc-need">“Bir şeyim var ama karışık, kimse anlamıyor.”</p>
+        <h3>Tasarım ve düzenleme</h3>
+        <p>Var olan sitenizi ya da uygulamanızı sadeleştiririz: düğmeler bulunur, yazılar okunur, müşteri kaybolmaz.</p>
+        <p class="svc-ex"><b>Örneğin:</b> eski siteyi yenileme, ekranları sadeleştirme</p>
+        <button type="button" class="btn btn-line btn-sm" data-plan="Web uygulaması">Bunu istiyorum <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></button>
+      </article>
     </div>
   </div>
 </section>
 
-<section id="isler" class="sec sec-alt">
+<section id="dene" class="sec sec-alt">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">02 — İşler</p>
-      <h2>Açık kaynak, <em>herkes inceleyebilir.</em></h2>
-      <p class="sec-p">Her hizmet için sıfırdan yazdığımız bir örnek proje. Kodları, testleri ve belgeleri GitHub'da.</p>
+      <p class="label">02 — Deneyin</p>
+      <h2>Anlatmak yerine <em>gösterelim.</em></h2>
+      <p class="sec-p">Bunlar küçük ama gerçekten çalışan örnekler. Dokunun, kurcalayın; bozamazsınız.</p>
+    </div>
+    <p class="nojs">Örnekler JavaScript ile çalışır.</p>
+    <div class="demos">
+      <article class="demo-card">
+        <div class="dc-stage">
+          <div class="dphone">
+            <div class="dp-notch"></div>
+            <div class="dp-screen" id="rd">
+              <div class="rd-form" id="rd-form">
+                <p class="dp-h">Makas Stüdyo</p>
+                <p class="dp-s">1. Gün seçin</p>
+                <div class="rd-days" id="rd-days" role="radiogroup" aria-label="Gün"></div>
+                <p class="dp-s">2. Saat seçin <small>gri olanlar dolu</small></p>
+                <div class="rd-slots" id="rd-slots" role="radiogroup" aria-label="Saat"></div>
+                <button type="button" class="rd-ok" id="rd-ok" disabled>Önce saat seçin</button>
+              </div>
+              <div class="rd-done" id="rd-done" hidden>
+                <span class="rd-check" aria-hidden="true"><svg class="ic"><use href="#i-tik"/></svg></span>
+                <p class="dp-h">Randevunuz alındı</p>
+                <p class="rd-sum" id="rd-sum"></p>
+                <p class="rd-note">Bir gün önce hatırlatma mesajı gelir.</p>
+                <button type="button" class="rd-again" id="rd-again">Yeni randevu</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="dc-b">
+          <p class="meta"><span class="tag">Telefon uygulaması</span></p>
+          <h3>Randevu uygulaması</h3>
+          <p>Gün seçin, saat seçin, onaylayın. Müşteriniz telefon açmadan randevu alır, siz de dolu saatleri tek ekranda görürsünüz.</p>
+          <button type="button" class="link" data-plan="Mobil uygulama">Bana da böyle bir şey lazım →</button>
+        </div>
+      </article>
+
+      <article class="demo-card">
+        <div class="dc-stage">
+          <div class="auto" id="auto">
+            <div class="auto-desk">
+              <p class="auto-t"><svg class="ic" aria-hidden="true"><use href="#i-web"/></svg>Masaüstü <span id="auto-n">8 dosya</span></p>
+              <ul class="auto-files" id="auto-files">
+                <li data-f="0"><i class="ft pdf">PDF</i>fatura_mart.pdf</li>
+                <li data-f="1"><i class="ft jpg">JPG</i>IMG_2041.jpg</li>
+                <li data-f="2"><i class="ft xls">XLS</i>satislar.xlsx</li>
+                <li data-f="0"><i class="ft pdf">PDF</i>fatura_nisan.pdf</li>
+                <li data-f="1"><i class="ft jpg">JPG</i>dukkan_on.jpg</li>
+                <li data-f="2"><i class="ft xls">XLS</i>stok_listesi.xlsx</li>
+                <li data-f="0"><i class="ft pdf">PDF</i>kira_dekont.pdf</li>
+                <li data-f="1"><i class="ft jpg">JPG</i>urun_12.jpg</li>
+              </ul>
+            </div>
+            <div class="auto-folders">
+              <div class="fold"><p><svg class="ic" aria-hidden="true"><use href="#i-belge"/></svg>Faturalar <b>0</b></p><ul></ul></div>
+              <div class="fold"><p><svg class="ic" aria-hidden="true"><use href="#i-goz"/></svg>Fotoğraflar <b>0</b></p><ul></ul></div>
+              <div class="fold"><p><svg class="ic" aria-hidden="true"><use href="#i-para"/></svg>Tablolar <b>0</b></p><ul></ul></div>
+            </div>
+            <div class="auto-act">
+              <button type="button" class="btn btn-solid btn-sm" id="auto-go">Otomatik düzenle</button>
+              <button type="button" class="btn btn-line btn-sm" id="auto-reset" hidden>Dağıt, tekrar dene</button>
+              <span class="stat" id="auto-stat" role="status"></span>
+            </div>
+          </div>
+        </div>
+        <div class="dc-b">
+          <p class="meta"><span class="tag">Otomasyon</span></p>
+          <h3>Tek tıkla düzen</h3>
+          <p>Dağınık dosyalar kendi klasörüne gider. Gerçekte bu iş her gün kendiliğinden yapılır; siz hiç düğmeye bile basmazsınız.</p>
+          <button type="button" class="link" data-plan="Otomasyon / betik">Benim de böyle bir işim var →</button>
+        </div>
+      </article>
+
+      <article class="demo-card wide">
+        <div class="dc-stage">
+          <div class="ba" id="ba">
+            <div class="ba-old" aria-hidden="true">
+              <p class="o-top">☎ Tel için aşağı bakınız · <u>Anasayfa</u> | <u>Hakkımızda</u> | <u>Ürünler</u> | <u>Galeri</u> | <u>Ziyaretçi Defteri</u> | <u>İletişim</u></p>
+              <p class="o-h">★ HOŞGELDİNİZ!!! ★</p>
+              <p class="o-blink">YENİ!! KAMPANYA!!</p>
+              <p class="o-txt">Firmamız 1998 yılından beri sizlere en kaliteli hizmeti en uygun fiyata sunmaktadır. Sitemizde gezinmek için yukarıdaki menüyü kullanabilirsiniz. Menümüzü görmek için Ürünler sayfasına tıklayınız ve ardından alt menüden kategori seçiniz.</p>
+              <p class="o-foot">Bu site en iyi 1024x768 çözünürlükte görüntülenir. Ziyaretçi sayısı: 004817</p>
+            </div>
+            <div class="ba-new" id="ba-new" aria-hidden="true">
+              <div class="n-nav"><b>Kahve Durağı</b><span>Menü</span><span>Konum</span><span class="n-tel">☎ Ara</span></div>
+              <div class="n-hero">
+                <p class="n-h">Taze kahve, sıcak sohbet.</p>
+                <p class="n-s">Menümüz tek dokunuşta. Masanızı önceden ayırtın.</p>
+                <span class="n-btn">Menüyü gör</span>
+              </div>
+            </div>
+            <span class="ba-tag l">Önce</span><span class="ba-tag r">Sonra</span>
+            <span class="ba-line" aria-hidden="true"><i>⇆</i></span>
+            <input type="range" class="ba-range" id="ba-range" min="0" max="100" value="50" aria-label="Önce ve sonra arasında kaydırın">
+          </div>
+        </div>
+        <div class="dc-b">
+          <p class="meta"><span class="tag">Tasarım ve düzenleme</span></p>
+          <h3>Önce / sonra</h3>
+          <p>Ortadaki çizgiyi sağa sola kaydırın. Aynı bilgi, ama müşteri aradığını üç saniyede buluyor: menü, konum, telefon.</p>
+          <button type="button" class="link" data-plan="Web uygulaması">Benim sitemi de düzeltin →</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="isler" class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">03 — Örnekler</p>
+      <h2>Yaptığımız işler, <em>açıkta.</em></h2>
+      <p class="sec-p">Her biri sıfırdan yazıldı. Kodları herkese açık; isteyen inceleyebilir, nasıl çalıştığını görebilir.</p>
     </div>
     <div class="work">
       <a class="job" href="https://github.com/Luskavex/paperboard" rel="noopener noreferrer">
@@ -150,274 +291,437 @@
           <div class="kanban"><div><p>Yapılacak</p><u></u><u class="mv"></u></div><div><p>Sürüyor</p><u></u></div><div><p>Bitti</p><u></u><u class="ghost"></u></div></div>
         </div>
         <div class="job-b">
-          <p class="meta"><span class="tag">Web</span>HTML · CSS · JS</p>
+          <p class="meta"><span class="tag">Web sitesi</span></p>
           <h3>Paperboard <span class="arr" aria-hidden="true">↗</span></h3>
-          <p>İnternetsiz çalışan, kurulum istemeyen bir iş panosu. Veriler tarayıcıda kalır, kartlar sürükle bırak ya da klavyeyle taşınır.</p>
-        </div>
-      </a>
-      <a class="job" href="https://github.com/Luskavex/verdant" rel="noopener noreferrer">
-        <div class="frame demo" aria-hidden="true">
-          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">verdant · bileşenler</span></div>
-          <div class="ds"><div class="sw"><i></i><i></i><i></i><i></i><i></i></div><div class="ds-row"><b class="ds-btn">Kaydet</b><b class="ds-btn alt">Vazgeç</b><span class="ds-tog"></span></div><p class="ds-type">Aa <small>Başlık · Metin · Kod</small></p></div>
-        </div>
-        <div class="job-b">
-          <p class="meta"><span class="tag">Arayüz</span>CSS · Tasarım sistemi</p>
-          <h3>Verdant <span class="arr" aria-hidden="true">↗</span></h3>
-          <p>Koyu yeşil, erişilebilir bir tasarım sistemi: renk, yazı ve boşluk değişkenleri, kontrastı ölçülmüş bileşenler, tek CSS dosyası.</p>
+          <p>İşleri kartlara yazıp “yapılacak, sürüyor, bitti” diye taşıdığınız bir pano. Kurulum yok, internetsiz de çalışır.</p>
         </div>
       </a>
       <a class="job" href="https://github.com/Luskavex/tempo" rel="noopener noreferrer">
         <div class="frame demo" aria-hidden="true">
-          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">tempo · odak</span></div>
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">tempo</span></div>
           <div class="breath"><span class="ring"></span><p><b>Nefes al</b><b>Nefes ver</b></p></div>
         </div>
         <div class="job-b">
-          <p class="meta"><span class="tag">Mobil</span>Flutter · Dart</p>
+          <p class="meta"><span class="tag">Telefon uygulaması</span></p>
           <h3>Tempo <span class="arr" aria-hidden="true">↗</span></h3>
-          <p>Odak süresi ve nefes egzersizi uygulaması. Hesap, reklam ya da internet izni yok; ayarlar telefonda saklanır.</p>
+          <p>Odaklanma ve nefes egzersizi uygulaması. Reklam yok, hesap açmak yok, internet izni bile istemez.</p>
         </div>
       </a>
       <a class="job" href="https://github.com/Luskavex/shelf" rel="noopener noreferrer">
         <div class="frame demo" aria-hidden="true">
-          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">shelf apply</span></div>
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">shelf</span></div>
           <ol class="log">
             <li><b class="ok">→</b> fatura_mart.pdf  Belgeler/2026</li>
             <li><b class="ok">→</b> IMG_2041.jpg  Fotoğraflar/03</li>
             <li><b class="ok">→</b> sunum.pptx  Belgeler/İş</li>
             <li><b class="no">=</b> notlar.txt  zaten yerinde</li>
-            <li><b class="ok">✓</b> geri alma kaydı yazıldı</li>
+            <li><b class="ok">✓</b> istenirse geri alınır</li>
           </ol>
         </div>
         <div class="job-b">
-          <p class="meta"><span class="tag">Özel yazılım</span>Python · Komut satırı</p>
+          <p class="meta"><span class="tag">Otomasyon</span></p>
           <h3>Shelf <span class="arr" aria-hidden="true">↗</span></h3>
-          <p>Kurallara göre dosya düzenleyici. Önce ne yapacağını gösterir, hiçbir dosyanın üzerine yazmaz, tek komutla geri alınır.</p>
+          <p>Dağınık dosyaları kendi kendine klasörlere yerleştirir. Önce ne yapacağını gösterir, hiçbir şeyi silmez, tek komutla geri alınır.</p>
         </div>
       </a>
       <a class="job" href="https://github.com/Luskavex/sift" rel="noopener noreferrer">
         <div class="frame demo" aria-hidden="true">
-          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">sift predict</span></div>
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">sift</span></div>
           <div class="clf"><p class="q">“Siparişim üç gündür kargoya verilmedi”</p><div class="bars"><p><span>kargo</span><i class="w1"></i></p><p><span>iade</span><i class="w2"></i></p><p><span>ödeme</span><i class="w3"></i></p></div></div>
         </div>
         <div class="job-b">
-          <p class="meta"><span class="tag">Yapay zekâ</span>Python · Sıfırdan</p>
+          <p class="meta"><span class="tag">Yapay zekâ</span></p>
           <h3>Sift <span class="arr" aria-hidden="true">↗</span></h3>
-          <p>Destek mesajlarını konusuna göre ayıran metin sınıflandırıcı. Hazır kütüphane yok; Türkçeye uygun ayrıştırıcı ve Naive Bayes elle yazıldı.</p>
+          <p>Gelen müşteri mesajlarını okuyup konusuna göre ayırır: kargo mu, iade mi, ödeme mi. Doğru mesaj doğru kişiye gider.</p>
         </div>
       </a>
       <a class="job" href="https://github.com/Luskavex/hookline" rel="noopener noreferrer">
         <div class="frame demo" aria-hidden="true">
           <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">hookline</span></div>
           <ol class="log">
-            <li><b class="ok">POST</b> /hooks/magaza</li>
-            <li><b class="ok">✓</b> imza doğrulandı (HMAC)</li>
-            <li><b class="no">503</b> hedef meşgul, 2 sn sonra</li>
-            <li><b class="ok">200</b> iletildi, 2. deneme</li>
-            <li><b class="no">401</b> imzasız istek reddedildi</li>
+            <li><b class="ok">↓</b> mağazadan yeni sipariş</li>
+            <li><b class="ok">✓</b> gerçekten mağazadan mı? evet</li>
+            <li><b class="no">…</b> karşı taraf meşgul, bekle</li>
+            <li><b class="ok">✓</b> iletildi, 2. denemede</li>
+            <li><b class="no">✗</b> sahte istek reddedildi</li>
           </ol>
         </div>
         <div class="job-b">
-          <p class="meta"><span class="tag">API</span>Python · Webhook</p>
+          <p class="meta"><span class="tag">Programları bağlama</span></p>
           <h3>Hookline <span class="arr" aria-hidden="true">↗</span></h3>
-          <p>Gelen webhook'ların imzasını doğrulayıp hedef servise ileten küçük sunucu. Başarısız gönderimleri bekleyerek yeniden dener.</p>
+          <p>Bir programdan gelen haberi (ör. yeni sipariş) güvenle öbür programa taşır. Karşı taraf meşgulse vazgeçmez, bekleyip tekrar dener.</p>
+        </div>
+      </a>
+      <a class="job" href="https://github.com/Luskavex/verdant" rel="noopener noreferrer">
+        <div class="frame demo" aria-hidden="true">
+          <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span><span class="frame-t">verdant</span></div>
+          <div class="ds"><div class="sw"><i></i><i></i><i></i><i></i><i></i></div><div class="ds-row"><b class="ds-btn">Kaydet</b><b class="ds-btn alt">Vazgeç</b><span class="ds-tog"></span></div><p class="ds-type">Aa <small>Başlık · Metin</small></p></div>
+        </div>
+        <div class="job-b">
+          <p class="meta"><span class="tag">Tasarım</span></p>
+          <h3>Verdant <span class="arr" aria-hidden="true">↗</span></h3>
+          <p>Hazır renkler, yazılar ve düğmelerden oluşan bir tasarım takımı. Yeni bir sayfa yaparken her şey baştan uyumlu olur.</p>
         </div>
       </a>
     </div>
   </div>
 </section>
-<section id="surec" class="sec">
+
+<section id="surec" class="sec sec-alt">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">03 — Süreç</p>
-      <h2>Yedi adım, <em>hiçbiri atlanmaz.</em></h2>
+      <p class="label">04 — Nasıl çalışır?</p>
+      <h2>Dört adım, <em>hepsi açık.</em></h2>
     </div>
     <ol class="steps">
-      <li><span class="n">1</span><h3>Keşif</h3><p>Hedef, kullanıcı ve kısıtlar. Başarıyı birlikte tanımlarız.</p></li>
-      <li><span class="n">2</span><h3>Planlama</h3><p>Kapsam, mimari ve varsayımları yazılı bir süre.</p></li>
-      <li><span class="n">3</span><h3>Tasarım</h3><p>Akış ve ekranlar, koddan önce onaylanır.</p></li>
-      <li><span class="n">4</span><h3>Geliştirme</h3><p>Kısa döngüler, yol boyunca denenebilir sürümler.</p></li>
-      <li><span class="n">5</span><h3>Test</h3><p>İşlev, erişilebilirlik, hız ve güvenlik.</p></li>
-      <li><span class="n">6</span><h3>Yayın</h3><p>Belgeli yayın, hazır geri dönüş yolu.</p></li>
-      <li><span class="n">7</span><h3>Bakım</h3><p>Güncelleme, yama ve iyileştirme.</p></li>
+      <li><span class="st-ic"><svg class="ic" aria-hidden="true"><use href="#i-sohbet"/></svg></span><span class="n">1</span><h3>Anlatırsınız</h3><p>Ne istediğinizi kendi kelimelerinizle söyleyin. Aşağıdaki planlayıcı iki dakikada yardım eder.</p></li>
+      <li><span class="st-ic"><svg class="ic" aria-hidden="true"><use href="#i-belge"/></svg></span><span class="n">2</span><h3>Yazılı plan ve fiyat</h3><p>Ne yapılacak, ne kadar sürer, kaça mal olur: hepsi baştan yazılı. Onaylamadan başlamayız.</p></li>
+      <li><span class="st-ic"><svg class="ic" aria-hidden="true"><use href="#i-yap"/></svg></span><span class="n">3</span><h3>Biz yaparız, siz izlersiniz</h3><p>Yol boyunca deneyebileceğiniz sürümler göndeririz. Beğenmediğiniz yeri erkenden değiştiririz.</p></li>
+      <li><span class="st-ic"><svg class="ic" aria-hidden="true"><use href="#i-kutu"/></svg></span><span class="n">4</span><h3>Teslim ve destek</h3><p>Çalışan ürün, kullanım rehberi ve kaynak kod sizin. Sonrasında güncelleme ve bakım da yaparız.</p></li>
     </ol>
     <div class="rules">
-      <p><b>Dürüst kapsam.</b> Neyi yaptık, neyi yapmadık; açıkça söyleriz.</p>
-      <p><b>Az ama iyi.</b> Yerini hak etmeyen bağımlılık eklenmez.</p>
-      <p><b>Varsayılan gizlilik.</b> Takip yok, analitik yok. Bu sitede de.</p>
-      <p><b>Tasarımda güvenlik.</b> Şifreler koddan ayrı, sınırlar yazılı.</p>
+      <p><b>Sürpriz yok.</b> Teklifte neyin dahil olmadığı da yazar.</p>
+      <p><b>Kod sizin.</b> Başka biriyle devam etmek isterseniz yarım kalmazsınız.</p>
+      <p><b>Gizlilik.</b> Müşterilerinizi gizlice izleyen kod koymayız.</p>
+      <p><b>Dürüstlük.</b> Yapamayacağımız işi “yaparız” demeyiz.</p>
     </div>
   </div>
 </section>
 
-<section id="planla" class="sec sec-alt">
+<section id="planla" class="sec">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">04 — Planlayıcı</p>
-      <h2>Projenizi <em>iki dakikada özetleyin.</em></h2>
-      <p class="sec-p">Seçin, yazın, kopyalayın. Özet tarayıcınızda oluşur; hiçbir yere gönderilmez, hiçbir yerde saklanmaz.</p>
+      <p class="label">05 — Proje başlat</p>
+      <h2>Ne istediğinizi <em>iki dakikada yazın.</em></h2>
+      <p class="sec-p">Seçin, yazın, kopyalayın ve bize gönderin. Yazdıklarınız sadece sizin tarayıcınızda durur; biz siz göndermeden görmeyiz.</p>
     </div>
-    <p class="nojs">Planlayıcı JavaScript ile çalışır. Kapalıysa ihtiyacınızı doğrudan <a class="ul" href="#iletisim">iletişim</a> bölümünden yazabilirsiniz.</p>
+    <p class="nojs">Bu bölüm JavaScript ile çalışır. Kapalıysa ihtiyacınızı doğrudan <a class="ul" href="#iletisim">iletişim</a> bölümünden yazabilirsiniz.</p>
     <div class="plan" id="plan">
       <div class="plan-form">
         <fieldset>
           <legend><span>1</span>Ne yapılacak?</legend>
           <div class="chips">
             <label><input type="radio" name="tur" value="Web sitesi" data-w="1" checked><span>Web sitesi</span></label>
-            <label><input type="radio" name="tur" value="Web uygulaması" data-w="3"><span>Web uygulaması</span></label>
-            <label><input type="radio" name="tur" value="Mobil uygulama" data-w="3"><span>Mobil uygulama</span></label>
-            <label><input type="radio" name="tur" value="Masaüstü / komut satırı aracı" data-w="2"><span>Masaüstü aracı</span></label>
+            <label><input type="radio" name="tur" value="Mobil uygulama" data-w="3"><span>Telefon uygulaması</span></label>
             <label><input type="radio" name="tur" value="Otomasyon / betik" data-w="1"><span>Otomasyon</span></label>
-            <label><input type="radio" name="tur" value="API / entegrasyon" data-w="2"><span>API / entegrasyon</span></label>
+            <label><input type="radio" name="tur" value="Masaüstü / komut satırı aracı" data-w="2"><span>Özel program</span></label>
+            <label><input type="radio" name="tur" value="API / entegrasyon" data-w="2"><span>Programları bağlama</span></label>
+            <label><input type="radio" name="tur" value="Web uygulaması" data-w="3"><span>Tasarım / yenileme</span></label>
           </div>
         </fieldset>
         <fieldset>
-          <legend><span>2</span>Neler gerekli?</legend>
+          <legend><span>2</span>Neler olsun? <small class="lg-s">birden çok seçebilirsiniz</small></legend>
           <div class="chips">
-            <label><input type="checkbox" name="oz" value="Kullanıcı girişi" data-w="2"><span>Kullanıcı girişi</span></label>
-            <label><input type="checkbox" name="oz" value="Yönetim paneli" data-w="2"><span>Yönetim paneli</span></label>
-            <label><input type="checkbox" name="oz" value="Ödeme altyapısı" data-w="3"><span>Ödeme</span></label>
-            <label><input type="checkbox" name="oz" value="İnternetsiz çalışma" data-w="2"><span>İnternetsiz çalışma</span></label>
-            <label><input type="checkbox" name="oz" value="Bildirimler" data-w="1"><span>Bildirimler</span></label>
-            <label><input type="checkbox" name="oz" value="Çok dilli içerik" data-w="1"><span>Çok dil</span></label>
-            <label><input type="checkbox" name="oz" value="Dosya yükleme" data-w="1"><span>Dosya yükleme</span></label>
-            <label><input type="checkbox" name="oz" value="Dış servis bağlantısı" data-w="1"><span>Dış servis</span></label>
-            <label><input type="checkbox" name="oz" value="Arama ve filtreleme" data-w="1"><span>Arama / filtre</span></label>
-            <label><input type="checkbox" name="oz" value="Raporlama / dışa aktarma" data-w="1"><span>Raporlama</span></label>
+            <label><input type="checkbox" name="oz" value="Kullanıcı girişi" data-w="2"><span>Üye girişi</span></label>
+            <label><input type="checkbox" name="oz" value="Yönetim paneli" data-w="2"><span>Kendim düzenleyebileyim</span></label>
+            <label><input type="checkbox" name="oz" value="Ödeme altyapısı" data-w="3"><span>Online ödeme</span></label>
+            <label><input type="checkbox" name="oz" value="Randevu / rezervasyon" data-w="2"><span>Randevu</span></label>
+            <label><input type="checkbox" name="oz" value="İnternetsiz çalışma" data-w="2"><span>İnternetsiz çalışsın</span></label>
+            <label><input type="checkbox" name="oz" value="Bildirimler" data-w="1"><span>Bildirim</span></label>
+            <label><input type="checkbox" name="oz" value="Çok dilli içerik" data-w="1"><span>Birden çok dil</span></label>
+            <label><input type="checkbox" name="oz" value="Dosya yükleme" data-w="1"><span>Dosya / fotoğraf yükleme</span></label>
+            <label><input type="checkbox" name="oz" value="Harita / konum" data-w="1"><span>Harita</span></label>
+            <label><input type="checkbox" name="oz" value="Raporlama / dışa aktarma" data-w="1"><span>Rapor / Excel</span></label>
           </div>
         </fieldset>
         <fieldset>
-          <legend><span>3</span>Zaman</legend>
+          <legend><span>3</span>Ne zamana lazım?</legend>
           <div class="chips">
             <label><input type="radio" name="zaman" value="Acelesi yok" checked><span>Acelesi yok</span></label>
             <label><input type="radio" name="zaman" value="1–3 ay içinde"><span>1–3 ay</span></label>
             <label><input type="radio" name="zaman" value="1 ay içinde"><span>1 ay içinde</span></label>
-            <label><input type="radio" name="zaman" value="Belirli bir tarihe yetişmeli"><span>Belirli bir tarih</span></label>
+            <label><input type="radio" name="zaman" value="Belirli bir tarihe yetişmeli"><span>Belli bir tarih var</span></label>
           </div>
         </fieldset>
         <fieldset class="txt">
           <legend><span>4</span>Kısaca anlatın</legend>
-          <label><span>Proje adı <small>isteğe bağlı</small></span><input id="pl-ad" type="text" maxlength="80" autocomplete="off" placeholder="Örn. Randevu sistemi"></label>
-          <label><span>Ne yapmalı, kim kullanacak?</span><textarea id="pl-ne" rows="3" maxlength="1200" placeholder="Örn. Müşteriler telefondan randevu alsın, biz panelden görelim."></textarea></label>
-          <label><span>Olmazsa olmazlar <small>her satıra bir madde</small></span><textarea id="pl-sart" rows="3" maxlength="1200" placeholder="Örn. SMS ile hatırlatma"></textarea></label>
+          <label><span>İşletmenizin ya da projenin adı <small>isteğe bağlı</small></span><input id="pl-ad" type="text" maxlength="80" autocomplete="off" placeholder="Örn. Kahve Durağı"></label>
+          <label><span>Ne yapsın, kim kullansın?</span><textarea id="pl-ne" rows="3" maxlength="1200" placeholder="Örn. Müşteriler telefondan randevu alsın, ben de hangi saatlerin dolu olduğunu göreyim."></textarea></label>
+          <label><span>Mutlaka olsun dediğiniz şeyler <small>her satıra bir tane</small></span><textarea id="pl-sart" rows="3" maxlength="1200" placeholder="Örn. Randevudan bir gün önce hatırlatma"></textarea></label>
         </fieldset>
       </div>
 
       <aside class="plan-out frame" aria-label="Proje özeti">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-t">proje-ozeti.md</span></div>
+        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-t">proje özetiniz</span></div>
         <div class="scope">
-          <p class="scope-t">Kaba kapsam <b id="pl-boy">Küçük</b></p>
+          <p class="scope-t">İşin büyüklüğü <b id="pl-boy">Küçük</b></p>
           <div class="scope-bar" aria-hidden="true"><i></i><i></i><i></i></div>
           <p class="scope-p" id="pl-boy-p"></p>
         </div>
         <pre class="brief" id="pl-out" tabindex="0" aria-label="Oluşan özet metni"></pre>
         <div class="plan-act">
           <button type="button" class="btn btn-solid btn-sm" id="pl-kopya">Kopyala</button>
-          <button type="button" class="btn btn-line btn-sm" id="pl-indir">İndir (.md)</button>
+          <button type="button" class="btn btn-line btn-sm" id="pl-indir">Dosya olarak indir</button>
           <button type="button" class="btn btn-line btn-sm" id="pl-sil">Temizle</button>
           <span class="stat" id="pl-stat" role="status"></span>
         </div>
+        <p class="plan-next">Kopyaladınız mı? <a class="ul" href="#iletisim">Şimdi bize gönderin →</a></p>
       </aside>
     </div>
   </div>
 </section>
 
-<section id="araclar" class="sec">
+<section id="araclar" class="sec sec-alt">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">05 — Araçlar</p>
-      <h2>Küçük araçlar, <em>tarayıcınızda çalışır.</em></h2>
-      <p class="sec-p">Her işte baktığımız üç ölçü. Ücretsiz, kayıtsız; girdiğiniz hiçbir şey bu sayfadan çıkmaz.</p>
+      <p class="label">06 — Ücretsiz araçlar</p>
+      <h2>İşinize yarar, <em>bedava, kayıtsız.</em></h2>
+      <p class="sec-p">Hepsi kendi tarayıcınızda çalışır. Yazdığınız hiçbir şey bir yere gönderilmez, kaydedilmez.</p>
     </div>
     <p class="nojs">Araçlar JavaScript ile çalışır.</p>
-    <div class="tools">
-      <article class="tool frame" id="kontrast">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-t">kontrast</span></div>
-        <div class="tool-b">
-          <h3>Renk kontrastı</h3>
-          <p class="tool-p">Metin ile arka planın okunurluğu, WCAG 2.2 ölçüsüyle.</p>
-          <div class="pick">
-            <label><span>Metin</span><input type="color" id="kc-fg" value="#e8efe9"><input type="text" id="kc-fg-t" value="#e8efe9" maxlength="7" spellcheck="false" aria-label="Metin rengi, onaltılık"></label>
-            <button type="button" class="swap" id="kc-swap" aria-label="Renkleri değiştir">⇄</button>
-            <label><span>Arka plan</span><input type="color" id="kc-bg" value="#070a08"><input type="text" id="kc-bg-t" value="#070a08" maxlength="7" spellcheck="false" aria-label="Arka plan rengi, onaltılık"></label>
+    <div class="toolbox" id="toolbox">
+      <div class="tb-tabs" role="tablist" aria-label="Araçlar">
+        <button type="button" role="tab" id="tb-onizle" aria-controls="onizle" aria-selected="true"><svg class="ic" aria-hidden="true"><use href="#i-goz"/></svg><span>Site önizleme</span></button>
+        <button type="button" role="tab" id="tb-qr" aria-controls="qr" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-qr"/></svg><span>QR kod</span></button>
+        <button type="button" role="tab" id="tb-zaman" aria-controls="zaman" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-saat"/></svg><span>Zaman hesabı</span></button>
+        <button type="button" role="tab" id="tb-menu" aria-controls="menu-yap" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-belge"/></svg><span>Fiyat listesi</span></button>
+        <button type="button" role="tab" id="tb-adres" aria-controls="adres" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-adres"/></svg><span>Site adı bulucu</span></button>
+        <button type="button" role="tab" id="tb-parola" aria-controls="parola" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-anahtar"/></svg><span>Şifre üretici</span></button>
+        <button type="button" role="tab" id="tb-kontrast" aria-controls="kontrast" aria-selected="false"><svg class="ic" aria-hidden="true"><use href="#i-tasarim"/></svg><span>Renk okunuyor mu?</span></button>
+      </div>
+
+      <!-- 1. site preview -->
+      <article class="tb-panel on" role="tabpanel" id="onizle" aria-labelledby="tb-onizle">
+        <div class="tb-side">
+          <h3>Siteniz nasıl görünürdü?</h3>
+          <p class="tool-p">Adınızı yazın, işinizi ve renginizi seçin. Örnek site anında değişir.</p>
+          <label class="fld"><span>İşletmenizin adı</span><input type="text" id="sp-ad" maxlength="28" autocomplete="off" value="Kahve Durağı"></label>
+          <div class="fld"><span id="sp-tur-l">Ne iş yapıyorsunuz?</span>
+            <div class="chips" role="radiogroup" aria-labelledby="sp-tur-l">
+              <label><input type="radio" name="sp-tur" value="kafe" checked><span>Kafe / restoran</span></label>
+              <label><input type="radio" name="sp-tur" value="kuafor"><span>Kuaför / güzellik</span></label>
+              <label><input type="radio" name="sp-tur" value="magaza"><span>Mağaza</span></label>
+              <label><input type="radio" name="sp-tur" value="ofis"><span>Ofis / danışman</span></label>
+              <label><input type="radio" name="sp-tur" value="spor"><span>Spor salonu</span></label>
+              <label><input type="radio" name="sp-tur" value="diger"><span>Diğer</span></label>
+            </div>
           </div>
-          <div class="kc-prev" id="kc-prev"><b>Aa</b><span>Küçük metin böyle okunur.</span></div>
-          <p class="kc-oran"><b id="kc-oran">—</b><span>kontrast oranı</span></p>
-          <ul class="badges" id="kc-badges">
-            <li data-min="4.5">AA metin <i></i></li>
-            <li data-min="3">AA büyük metin <i></i></li>
-            <li data-min="7">AAA metin <i></i></li>
-          </ul>
+          <div class="fld"><span id="sp-renk-l">Renginiz</span>
+            <div class="swatches" role="radiogroup" aria-labelledby="sp-renk-l">
+              <label><input type="radio" name="sp-renk" value="#2e7d52" checked><i class="c1"></i><span class="sr">Yeşil</span></label>
+              <label><input type="radio" name="sp-renk" value="#2f6fd1"><i class="c2"></i><span class="sr">Mavi</span></label>
+              <label><input type="radio" name="sp-renk" value="#c2413b"><i class="c3"></i><span class="sr">Kırmızı</span></label>
+              <label><input type="radio" name="sp-renk" value="#d0782a"><i class="c4"></i><span class="sr">Turuncu</span></label>
+              <label><input type="radio" name="sp-renk" value="#7a4fc9"><i class="c5"></i><span class="sr">Mor</span></label>
+              <label><input type="radio" name="sp-renk" value="#2a2a2a"><i class="c6"></i><span class="sr">Siyah</span></label>
+              <label class="sw-custom"><input type="color" id="sp-ozel" value="#b5446e" aria-label="Kendi renginizi seçin"><span aria-hidden="true">+</span></label>
+            </div>
+          </div>
+          <div class="seg" role="group" aria-label="Görünüm">
+            <button type="button" id="sp-pc" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-web"/></svg>Bilgisayar</button>
+            <button type="button" id="sp-tel" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-mobil"/></svg>Telefon</button>
+          </div>
+          <button type="button" class="btn btn-solid" id="sp-plan">Bunu bana yapın <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></button>
+        </div>
+        <div class="sp-stage">
+          <div class="sp" id="sp" data-dev="pc">
+            <div class="sp-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="sp-url" id="sp-url">kahveduragi.com</span></div>
+            <div class="sp-site">
+              <div class="sp-nav"><b id="sp-logo">Kahve Durağı</b><span class="sp-links" id="sp-links"></span><i class="sp-burger" aria-hidden="true"></i></div>
+              <div class="sp-hero">
+                <p class="sp-eyebrow" id="sp-eyebrow"></p>
+                <p class="sp-title" id="sp-title"></p>
+                <p class="sp-sub" id="sp-sub"></p>
+                <span class="sp-btn" id="sp-btn"></span>
+              </div>
+              <div class="sp-cards" id="sp-cards"></div>
+              <div class="sp-foot" id="sp-foot"></div>
+            </div>
+          </div>
+          <p class="fine">Bu sadece bir taslak. Gerçek sitenizi sizin fotoğraflarınız ve yazılarınızla birlikte tasarlarız.</p>
         </div>
       </article>
 
-      <article class="tool frame" id="agirlik">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-t">sayfa ağırlığı</span></div>
-        <div class="tool-b">
-          <h3>Ne kadar sürede açılır?</h3>
-          <p class="tool-p">Sayfanın toplam aktarım boyutunu girin; bağlantıya göre kaba süre.</p>
-          <label class="kb"><input type="number" id="sa-kb" min="1" max="100000" step="1" value="500" inputmode="numeric"><span>KB</span></label>
-          <button type="button" class="link" id="sa-bu">Bu sayfanın boyutunu kullan</button>
-          <ul class="net" id="sa-net">
-            <li data-kbps="400" data-rtt="400"><span>Yavaş 3G</span><i><u></u></i><b>—</b></li>
-            <li data-kbps="1600" data-rtt="150"><span>Hızlı 3G</span><i><u></u></i><b>—</b></li>
-            <li data-kbps="9000" data-rtt="70"><span>4G</span><i><u></u></i><b>—</b></li>
-            <li data-kbps="50000" data-rtt="15"><span>Fiber</span><i><u></u></i><b>—</b></li>
-          </ul>
-          <p class="fine">Hesap: bağlantı kurulumu (3 gidiş-dönüş) + aktarım. İşlemci ve görsel çözme süresi dahil değil.</p>
+      <!-- 2. QR -->
+      <article class="tb-panel" role="tabpanel" id="qr" aria-labelledby="tb-qr">
+        <div class="tb-side">
+          <h3>QR kod oluşturucu</h3>
+          <p class="tool-p">Masaya menü linki, kapıya Wi-Fi şifresi, kartvizite iletişim bilgileriniz. Telefon kamerası okutunca açılır.</p>
+          <div class="seg" role="group" aria-label="QR türü">
+            <button type="button" data-qm="link" aria-pressed="true">Link</button>
+            <button type="button" data-qm="wifi" aria-pressed="false">Wi-Fi</button>
+            <button type="button" data-qm="kart" aria-pressed="false">Kartvizit</button>
+            <button type="button" data-qm="metin" aria-pressed="false">Yazı</button>
+          </div>
+          <div class="qm" data-qm-p="link"><label class="fld"><span>Link</span><input type="text" id="qr-link" maxlength="400" autocomplete="off" spellcheck="false" value="https://luskavex.github.io"></label></div>
+          <div class="qm" data-qm-p="wifi" hidden>
+            <label class="fld"><span>Wi-Fi adı</span><input type="text" id="qr-ssid" maxlength="32" autocomplete="off" spellcheck="false" placeholder="Örn. KahveDuragi_Misafir"></label>
+            <label class="fld"><span>Wi-Fi şifresi</span><input type="text" id="qr-pass" maxlength="63" autocomplete="off" spellcheck="false" placeholder="Şifresizse boş bırakın"></label>
+          </div>
+          <div class="qm" data-qm-p="kart" hidden>
+            <label class="fld"><span>Ad Soyad</span><input type="text" id="qr-k-ad" maxlength="60" autocomplete="off" placeholder="Örn. Ayşe Yılmaz"></label>
+            <label class="fld"><span>Telefon</span><input type="text" id="qr-k-tel" maxlength="20" autocomplete="off" inputmode="tel" placeholder="Örn. 0555 123 45 67"></label>
+            <label class="fld"><span>E-posta <small>isteğe bağlı</small></span><input type="text" id="qr-k-mail" maxlength="80" autocomplete="off" inputmode="email" spellcheck="false"></label>
+            <label class="fld"><span>Firma <small>isteğe bağlı</small></span><input type="text" id="qr-k-firma" maxlength="60" autocomplete="off"></label>
+          </div>
+          <div class="qm" data-qm-p="metin" hidden><label class="fld"><span>Yazı</span><textarea id="qr-metin" rows="3" maxlength="400" placeholder="Örn. İndirim kodu: HOSGELDIN10"></textarea></label></div>
+          <p class="fine" id="qr-info"></p>
+        </div>
+        <div class="qr-stage">
+          <div class="qr-box" id="qr-box" aria-live="polite"></div>
+          <div class="plan-act">
+            <button type="button" class="btn btn-solid btn-sm" id="qr-png">Resim olarak indir</button>
+            <button type="button" class="btn btn-line btn-sm" id="qr-svg">Baskı için (SVG)</button>
+            <span class="stat" id="qr-stat" role="status"></span>
+          </div>
         </div>
       </article>
 
-      <article class="tool frame" id="parola">
-        <div class="frame-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="frame-t">parola</span></div>
-        <div class="tool-b">
-          <h3>Parola üretici</h3>
-          <p class="tool-p">Tarayıcınızın güvenli rastgele sayı üreteciyle. Hiçbir yerde saklanmaz.</p>
-          <output class="pw" id="pw-out" aria-live="polite">—</output>
+      <!-- 3. time saved -->
+      <article class="tb-panel" role="tabpanel" id="zaman" aria-labelledby="tb-zaman">
+        <div class="tb-side">
+          <h3>Elle yapılan iş size kaça mal oluyor?</h3>
+          <p class="tool-p">Her hafta tekrar eden bir işi düşünün: tablo doldurmak, rapor hazırlamak, dosya taşımak…</p>
+          <label class="fld"><span>Bu iş haftada kaç saat sürüyor?</span><span class="num"><input type="number" id="zh-saat" min="0" max="80" step="0.5" value="5" inputmode="decimal"><em>saat</em></span></label>
+          <label class="fld"><span>Kaç kişi yapıyor?</span><span class="num"><input type="number" id="zh-kisi" min="1" max="500" step="1" value="1" inputmode="numeric"><em>kişi</em></span></label>
+          <label class="fld"><span>Bir saatin maliyeti <small>isteğe bağlı</small></span><span class="num"><input type="number" id="zh-ucret" min="0" max="100000" step="10" placeholder="0" inputmode="numeric"><em>₺</em></span></label>
+        </div>
+        <div class="zh-out">
+          <p class="zh-big"><b id="zh-yil">240</b><span>saat / yıl</span></p>
+          <ul class="zh-list">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-saat"/></svg><span>Bu, <b id="zh-gun">30</b> tam iş gününe denk.</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-belge"/></svg><span>Yaklaşık <b id="zh-ay">1,5</b> ay boyunca her gün sadece bu iş.</span></li>
+            <li id="zh-para-li" hidden><svg class="ic" aria-hidden="true"><use href="#i-para"/></svg><span>Yılda yaklaşık <b id="zh-para">0 ₺</b> bu işe gidiyor.</span></li>
+          </ul>
+          <div class="zh-bar" aria-hidden="true"><i id="zh-fill"></i></div>
+          <p class="fine">Kaba hesap: yılda 48 çalışma haftası, günde 8 saat. Bir otomasyonun da kurulum maliyeti olur; bu hesap sadece ne kadar zaman gittiğini gösterir.</p>
+          <button type="button" class="btn btn-line btn-sm" id="zh-plan">Bu işi otomatikleştirelim <svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg></button>
+        </div>
+      </article>
+
+      <!-- 4b. price list / menu maker -->
+      <article class="tb-panel" role="tabpanel" id="menu-yap" aria-labelledby="tb-menu">
+        <div class="tb-side">
+          <h3>Fiyat listesi yapıcı</h3>
+          <p class="tool-p">Menünüzü ya da fiyat listenizi yazın, düzgün bir sayfa olarak yazdırın veya PDF kaydedin.</p>
+          <label class="fld"><span>Başlık</span><input type="text" id="mn-bas" maxlength="40" autocomplete="off" value="Kahve Durağı"></label>
+          <label class="fld"><span>Alt yazı <small>isteğe bağlı</small></span><input type="text" id="mn-alt" maxlength="60" autocomplete="off" value="Menü"></label>
+          <label class="fld"><span>Ürünler <small>her satıra “ad - fiyat”, başlık için sonuna “:” koyun</small></span><textarea id="mn-liste" rows="9" maxlength="3000" spellcheck="false">Sıcak içecekler:
+Türk kahvesi - 60
+Filtre kahve - 75
+Latte - 90
+Çay - 20
+Tatlılar:
+Cheesecake - 140
+Brownie - 110</textarea></label>
+          <div class="seg" role="group" aria-label="Görünüm">
+            <button type="button" data-mn="sade" aria-pressed="true">Sade</button>
+            <button type="button" data-mn="zarif" aria-pressed="false">Zarif</button>
+            <button type="button" data-mn="koyu" aria-pressed="false">Koyu</button>
+          </div>
+        </div>
+        <div class="mn-stage">
+          <div class="mn-paper" id="mn-paper" data-mn="sade">
+            <p class="mn-t" id="mn-t"></p>
+            <p class="mn-a" id="mn-a"></p>
+            <div class="mn-list" id="mn-list"></div>
+          </div>
+          <div class="plan-act">
+            <button type="button" class="btn btn-solid btn-sm" id="mn-yaz">Yazdır / PDF kaydet</button>
+            <span class="stat" id="mn-stat" role="status"></span>
+          </div>
+          <p class="fine">Fiyatların yanına ₺ kendiliğinden eklenir. Yazdırma penceresinde “PDF olarak kaydet”i seçerseniz dosya olarak saklarsınız.</p>
+        </div>
+      </article>
+
+      <!-- 4. domain ideas -->
+      <article class="tb-panel" role="tabpanel" id="adres" aria-labelledby="tb-adres">
+        <div class="tb-side">
+          <h3>Siteniz için adres fikri</h3>
+          <p class="tool-p">İşletmenizin adını yazın; Türkçe harfleri düzeltip akılda kalan adres önerileri çıkaralım.</p>
+          <label class="fld"><span>İşletmenizin adı</span><input type="text" id="ad-ad" maxlength="40" autocomplete="off" value="Kahve Durağı"></label>
+          <label class="fld"><span>Şehir <small>isteğe bağlı</small></span><input type="text" id="ad-sehir" maxlength="20" autocomplete="off" placeholder="Örn. İzmir"></label>
+          <p class="fine">Bu sayfa hiçbir yere bağlanmaz, o yüzden adresin boşta olup olmadığına bakamaz. Beğendiğinizi bir alan adı satıcısında aratın.</p>
+        </div>
+        <div class="ad-out">
+          <ul class="ad-list" id="ad-list"></ul>
+          <ul class="ad-tips" id="ad-tips"></ul>
+          <span class="stat" id="ad-stat" role="status"></span>
+        </div>
+      </article>
+
+      <!-- 5. password -->
+      <article class="tb-panel" role="tabpanel" id="parola" aria-labelledby="tb-parola">
+        <div class="tb-side">
+          <h3>Güçlü şifre üretici</h3>
+          <p class="tool-p">Tahmin edilemeyen bir şifre. Tarayıcınız üretir, hiçbir yerde saklanmaz.</p>
           <label class="len">Uzunluk <b id="pw-len-v">20</b><input type="range" id="pw-len" min="12" max="64" value="20"></label>
           <div class="opts">
-            <label><input type="checkbox" id="pw-buyuk" checked> A–Z</label>
-            <label><input type="checkbox" id="pw-rakam" checked> 0–9</label>
-            <label><input type="checkbox" id="pw-sembol" checked> !#%</label>
+            <label><input type="checkbox" id="pw-buyuk" checked> Büyük harf</label>
+            <label><input type="checkbox" id="pw-rakam" checked> Rakam</label>
+            <label><input type="checkbox" id="pw-sembol" checked> İşaret (!#%)</label>
           </div>
+        </div>
+        <div class="pw-stage">
+          <output class="pw" id="pw-out" aria-live="polite">—</output>
           <p class="ent">Güç: <b id="pw-ent">—</b></p>
           <div class="plan-act">
-            <button type="button" class="btn btn-line btn-sm" id="pw-yeni">Yenile</button>
             <button type="button" class="btn btn-solid btn-sm" id="pw-kopya">Kopyala</button>
+            <button type="button" class="btn btn-line btn-sm" id="pw-yeni">Yenisini üret</button>
             <span class="stat" id="pw-stat" role="status"></span>
           </div>
+          <p class="fine">İpucu: Her hesaba ayrı şifre kullanın ve bir şifre yöneticisine kaydedin.</p>
+        </div>
+      </article>
+
+      <!-- 6. contrast -->
+      <article class="tb-panel" role="tabpanel" id="kontrast" aria-labelledby="tb-kontrast">
+        <div class="tb-side">
+          <h3>Bu renklerle yazı okunur mu?</h3>
+          <p class="tool-p">Logonuz, tabelanız ya da siteniz için yazı rengini ve arka planı seçin.</p>
+          <div class="pick">
+            <label><span>Yazı rengi</span><input type="color" id="kc-fg" value="#e8efe9"><input type="text" id="kc-fg-t" value="#e8efe9" maxlength="7" spellcheck="false" aria-label="Yazı rengi kodu"></label>
+            <button type="button" class="swap" id="kc-swap" aria-label="Renkleri yer değiştir">⇄</button>
+            <label><span>Arka plan</span><input type="color" id="kc-bg" value="#070a08"><input type="text" id="kc-bg-t" value="#070a08" maxlength="7" spellcheck="false" aria-label="Arka plan rengi kodu"></label>
+          </div>
+        </div>
+        <div class="kc-stage">
+          <div class="kc-prev" id="kc-prev"><b>Aa</b><span>Küçük yazılar böyle görünür.</span></div>
+          <p class="kc-verdict" id="kc-verdict">—</p>
+          <ul class="badges" id="kc-badges">
+            <li data-min="4.5">Normal yazı <i></i></li>
+            <li data-min="3">Büyük başlık <i></i></li>
+            <li data-min="7">Gözü zayıf olanlar için <i></i></li>
+          </ul>
+          <p class="fine">Oran: <b id="kc-oran">—</b> (uluslararası WCAG ölçüsü; en az 4.5:1 önerilir)</p>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<section id="sss" class="sec sec-alt">
+<section id="sss" class="sec">
   <div class="wrap faq-in">
     <div class="sec-head">
-      <p class="label">06 — SSS</p>
-      <h2>Sık sorulanlar, <em>kısa cevaplar.</em></h2>
+      <p class="label">07 — Sorular</p>
+      <h2>Aklınıza takılanlar, <em>kısa cevaplar.</em></h2>
     </div>
     <div class="faq">
-      <details name="sss" open><summary>Bir proje ne kadar sürer?</summary><p>Kapsama bağlı. Keşif görüşmesinden sonra adımları ve tahmini süreyi yazılı bir planla paylaşırız. Tahmin değişirse bunu sona kalmadan, önceden söyleriz.</p></details>
-      <details name="sss"><summary>Fiyat nasıl belirleniyor?</summary><p>Kapsam netleşince yazılı teklif veririz. Teklifte neyin dahil olduğu kadar neyin dahil olmadığı da açıkça yazar; sonradan sürpriz kalem çıkmaz.</p></details>
-      <details name="sss"><summary>Kaynak kod kimin olur?</summary><p>Sizin. Teslimde kaynak kod, belgeler ve kurulum notları birlikte verilir; işi başka bir ekiple sürdürmek isterseniz yarım kalmazsınız.</p></details>
-      <details name="sss"><summary>Hangi teknolojileri kullanıyorsunuz?</summary><p>Web için HTML, CSS ve JavaScript; mobilde Flutter; araç ve otomasyonda Python, gerektiğinde C++. Seçimi işe göre yapar, nedenini yazarız.</p></details>
-      <details name="sss"><summary>Var olan bir projeyi devralır mısınız?</summary><p>Çoğu zaman evet. Önce kodu inceler, ne durumda olduğunu ve nerelerin riskli olduğunu yazıyla bildiririz; sonra birlikte karar veririz.</p></details>
-      <details name="sss"><summary>Yayından sonra ne oluyor?</summary><p>Süreçteki son adım bakım: güncelleme, güvenlik yaması ve iyileştirme. Bakımın kapsamı teklifte ayrıca yazılır.</p></details>
-      <details name="sss"><summary>Bu site benim hakkımda veri topluyor mu?</summary><p>Hayır. Çerez, takip kodu, analitik ya da form yok. Planlayıcıya ve araçlara yazdıklarınız yalnızca tarayıcınızda işlenir, sayfayı kapatınca silinir.</p></details>
-      <details name="sss"><summary>Nasıl iletişime geçerim?</summary><p>GitHub üzerinden. İsterseniz önce <a class="ul" href="#planla">planlayıcıyla</a> kısa bir özet hazırlayıp mesajınıza ekleyin; ilk görüşme çok daha verimli geçer.</p></details>
+      <details name="sss" open><summary>Hiç teknik bilgim yok, sorun olur mu?</summary><p>Olmaz. Ne istediğinizi kendi kelimelerinizle anlatmanız yeter. Teknik kararları biz veririz ve nedenini sade bir dille açıklarız.</p></details>
+      <details name="sss"><summary>Ne kadar sürer?</summary><p>İşin büyüklüğüne bağlı. İlk görüşmeden sonra adımları ve tahmini süreyi yazılı olarak veririz. Süre değişecekse bunu sona bırakmadan, önceden söyleriz.</p></details>
+      <details name="sss"><summary>Fiyat nasıl belirleniyor?</summary><p>Ne yapılacağı netleşince yazılı teklif veririz. Teklifte neyin dahil olduğu kadar neyin dahil olmadığı da yazar; sonradan sürpriz kalem çıkmaz.</p></details>
+      <details name="sss"><summary>İş bitince kod kimin olur?</summary><p>Sizin. Kaynak kod, kullanım rehberi ve kurulum notları birlikte teslim edilir. İleride başka biriyle devam etmek isterseniz yarım kalmazsınız.</p></details>
+      <details name="sss"><summary>Sitemi sonra kendim değiştirebilir miyim?</summary><p>İsterseniz evet. Planlayıcıda “Kendim düzenleyebileyim” seçeneğini işaretleyin; yazıları ve fotoğrafları kod bilmeden değiştirebileceğiniz bir panel ekleriz.</p></details>
+      <details name="sss"><summary>Elimde yarım kalmış bir proje var, devralır mısınız?</summary><p>Çoğu zaman evet. Önce inceleriz, ne durumda olduğunu ve nerelerin riskli olduğunu yazıyla bildiririz; sonra birlikte karar veririz.</p></details>
+      <details name="sss"><summary>Teslimden sonra bir şey bozulursa?</summary><p>Bakım ve destek ayrıca konuşulur ve teklifte yazılı olur: güncelleme, güvenlik düzeltmesi, küçük iyileştirmeler.</p></details>
+      <details name="sss"><summary>Sadece küçük bir değişiklik istiyorum, olur mu?</summary><p>Olur. Bir yazıyı değiştirmek, bir sayfa eklemek ya da bozulan bir şeyi düzeltmek gibi küçük işleri de yaparız. Planlayıcıya kısaca yazmanız yeter.</p></details>
+      <details name="sss"><summary>Bu site benim hakkımda bilgi topluyor mu?</summary><p>Hayır. Çerez, takip kodu ya da form yok. Araçlara ve planlayıcıya yazdıklarınız sadece sizin tarayıcınızda işlenir, sayfayı kapatınca silinir.</p></details>
     </div>
   </div>
 </section>
 
 <section id="iletisim" class="sec close">
   <div class="wrap close-in">
-    <p class="label">07 — İletişim</p>
+    <p class="label">08 — İletişim</p>
     <h2 class="huge">Bir fikriniz mi var? <em>Konuşalım.</em></h2>
-    <p class="close-p">Ne yapmak istediğinizi, zamanınızı ve kısıtlarınızı yazın. İsterseniz önce <a class="ul" href="#planla">planlayıcıyla</a> kısa bir özet hazırlayın. Bu sitede form yok; yazdıklarınız bu sunucudan geçmez.</p>
+    <ol class="how">
+      <li><span>1</span><p><a class="ul" href="#planla">Planlayıcıda</a> ne istediğinizi yazın.</p></li>
+      <li><span>2</span><p>“Kopyala” düğmesine basın.</p></li>
+      <li><span>3</span><p>Aşağıdan bize gönderin. En kısa sürede dönüş yaparız.</p></li>
+    </ol>
     <a class="gh" href="https://github.com/Luskavex" rel="noopener noreferrer">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
-      <span><small>GitHub</small>github.com/Luskavex</span>
+      <span><small>GitHub üzerinden yazın</small>github.com/Luskavex</span>
       <span class="arr" aria-hidden="true">↗</span>
     </a>
     <!-- CONTACT_EMAIL: gerçek bir adres olunca ekleyin:
